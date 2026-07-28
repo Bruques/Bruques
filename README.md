@@ -1,6 +1,6 @@
- - 👋 Olá, me chamo Bruno, sou desenvolvedor iOS com Swift, desde criança sempre fui apaixonado por tecnologia e inovação, depois de uma transição de carreira, me encontro em um lugar onde sou apaixonado pelo que faço!
-- 🌱 Hoje eu curso Sistemas de Informação e meu foco atual desenvolvimento mobile usando Swift com SwiftUI.
-- 💬 Também tenho um instagram @umporcentomais onde eu posto meu progresso como desenvolvedor e meu canal no youtube, SwiftUAI, no qual busco sempre estar postando para me manter motivado e espero poder ajudar novas pessoas que também estão começando no mundo da programação.
+ - 👋 Hi, I'm Bruno — an iOS Developer with 4+ years of experience building apps with Swift, UIKit and SwiftUI.
+- 💼 Currently building fintech ([MeuDinheiro](https://github.com/Bruques/MeuDinheiroiOS)) and agrotech ([Hortiflow](https://github.com/Bruques/hortiflow-produtor-app)) products end-to-end — iOS, backend and web.
+- 🌍 Open to remote freelance opportunities.
 
 <div align="center">
   <a href="https://github.com/Bruques">
@@ -23,8 +23,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg
  
  <div> 
   <a href="https://www.linkedin.com/in/bruno-marques-12b497219/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href = "mailto:brunonmarques1998@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-   <a href="https://instagram.com/umporcentomais" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+  <a href = "mailto:brunonmarques98@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
    
  
   ![Snake animation](https://github.com/Bruques/Bruques/blob/output/github-contribution-grid-snake.svg)
